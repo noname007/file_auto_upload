@@ -1,6 +1,6 @@
 module github.com/noname007/file_auto_upload
 
-go 1.24
+go 1.25.0
 
 require (
 	github.com/spf13/viper v1.20.1
@@ -24,6 +24,6 @@ require (
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
